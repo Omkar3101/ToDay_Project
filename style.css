@@ -1,0 +1,105 @@
+header{
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    align-items: center;
+}
+
+h1{
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+img{
+    cursor: pointer;
+}
+
+main{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+ul{
+    padding: 0px;
+}
+
+ul li{
+    list-style-type: none;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    font-weight:500;
+}
+
+.white-bottom-border{
+    border-bottom: 2px solid white;
+}
+
+.black-bottom-border{
+    border-bottom: 2px solid black;
+}
+
+ul li:last-child{
+    border: none;
+}
+
+li label{
+    display: flex;
+    align-items: center;
+    gap: 8px;
+}
+
+li input{
+    height: 20px;
+    width: 20px;
+}
+
+.container{
+    border: 2px solid black;
+    padding: 15px;
+    border-radius: 10px;
+}
+
+
+
+.dark{
+    background-color: black;
+    color: white;
+}
+
+.light{
+    background-color: white;
+    color: black;
+}
+
+.white-border{
+    border: 2px solid white;
+}
+
+.black-border{
+    border: 2px solid black;
+}
+
+
+.box-inside-container{
+    display: flex;
+    gap: 5px;
+}
+
+input{
+    padding: 10px;
+    border-radius: 5px;
+    width: 250px;
+}
+
+.add-btn{
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: none;
+    background-color: rgb(1, 194, 1);
+}
+
+.clear-btn{
+    padding: 10px 15px;
+    border-radius: 5px;
+    border: none;
+    background-color: red;
+}
